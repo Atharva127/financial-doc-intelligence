@@ -1,0 +1,46 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# API keys and secrets
+*.key
+*.secret
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Generated data - large files, rebuild with ingest.py
+data/pages/
+data/embeddings/
+chroma_db/
+
+# PDFs - don't commit proprietary documents
+data/pdfs/
+
+# Eval results - generated, not source
+eval/results/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log

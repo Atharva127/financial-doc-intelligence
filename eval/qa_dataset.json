@@ -1,0 +1,124 @@
+[
+  {
+    "id": "q01",
+    "question": "What was Alphabet's total revenue in Q1 2026?",
+    "expected_facts": ["109,896"],
+    "expected_pages": [7, 8, 9],
+    "query_type": "table",
+    "negative": false
+  },
+  {
+    "id": "q02",
+    "question": "What was Google Cloud revenue in Q1 2026?",
+    "expected_facts": ["20,028"],
+    "expected_pages": [2, 7, 8],
+    "query_type": "table",
+    "negative": false
+  },
+  {
+    "id": "q03",
+    "question": "What was Alphabet's net income in Q1 2026?",
+    "expected_facts": ["62,578"],
+    "expected_pages": [7, 8, 9],
+    "query_type": "table",
+    "negative": false
+  },
+  {
+    "id": "q04",
+    "question": "What was Google Services revenue in Q1 2026?",
+    "expected_facts": ["89,637"],
+    "expected_pages": [2, 7, 8],
+    "query_type": "table",
+    "negative": false
+  },
+  {
+    "id": "q05",
+    "question": "What was YouTube advertising revenue in Q1 2026?",
+    "expected_facts": ["9,883"],
+    "expected_pages": [2, 7, 8],
+    "query_type": "table",
+    "negative": false
+  },
+  {
+    "id": "q06",
+    "question": "What was Alphabet's total operating income in Q1 2026?",
+    "expected_facts": ["39,696"],
+    "expected_pages": [7, 8, 9],
+    "query_type": "table",
+    "negative": false
+  },
+  {
+    "id": "q07",
+    "question": "What was Google Network advertising revenue in Q1 2026?",
+    "expected_facts": ["6,971"],
+    "expected_pages": [2, 7, 8],
+    "query_type": "table",
+    "negative": false
+  },
+  {
+    "id": "q08",
+    "question": "What was Alphabet's total revenue growth rate year over year in Q1 2026?",
+    "expected_facts": ["22"],
+    "expected_pages": [5, 7, 9],
+    "query_type": "visual",
+    "negative": false
+  },
+  {
+    "id": "q09",
+    "question": "What was the United States revenue growth rate in Q1 2026?",
+    "expected_facts": ["23"],
+    "expected_pages": [5, 7, 9],
+    "query_type": "visual",
+    "negative": false
+  },
+  {
+    "id": "q10",
+    "question": "Describe the revenue trend shown in the charts for Q1 2026.",
+    "expected_facts": ["109,896", "22"],
+    "expected_pages": [5, 7, 9],
+    "query_type": "visual",
+    "negative": false
+  },
+  {
+    "id": "q11",
+    "question": "Which business segment showed the strongest revenue growth in Q1 2026?",
+    "expected_facts": ["Cloud", "20,028"],
+    "expected_pages": [2, 7, 8],
+    "query_type": "text",
+    "negative": false
+  },
+  {
+    "id": "q12",
+    "question": "What was Google Search and Other revenue in Q1 2026?",
+    "expected_facts": ["60,399"],
+    "expected_pages": [2, 7, 8],
+    "query_type": "table",
+    "negative": false
+  },
+  {
+    "id": "q13",
+    "question": "How did Other Bets revenue change from Q1 2025 to Q1 2026?",
+    "expected_facts": ["411", "450"],
+    "expected_pages": [2, 7, 8],
+    "query_type": "table",
+    "negative": false
+  },
+  {
+    "id": "q14",
+    "question": "What is Alphabet's CEO compensation for fiscal year 2026?",
+    "expected_facts": [],
+    "expected_pages": [],
+    "query_type": "text",
+    "negative": true,
+    "note": "Not in earnings release - system should say not available"
+  },
+  {
+    "id": "q15",
+    "question": "How many full-time employees does Alphabet have as of Q1 2026?",
+    "expected_facts": [],
+    "expected_pages": [],
+    "query_type": "text",
+    "negative": true,
+    "note": "Not in earnings release - system should say not available"
+  }
+]
